@@ -1,6 +1,6 @@
 # Frienden deployment
 
-Public static build artifacts only. Source: https://github.com/Jyonn/Sermo-Frontend/commit/fec547444188eb78fa08cf2a260773af9ebc51fb
+Public static build artifacts only. Source: https://github.com/Jyonn/Sermo-Frontend/commit/e802a32c27be932e9405d84ca8752107c5a6191b
 
-Release: 2026.12.05.7
+Release: 2026.12.05.8
 Domain: https://frienden.jyonn.space
