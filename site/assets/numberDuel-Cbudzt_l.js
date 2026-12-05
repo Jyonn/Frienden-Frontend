@@ -1,0 +1,1 @@
+function n(t){return/^[0-9]{4}$/.test(t)}function r(t,e){return Math.max(0,Math.ceil(t-e))}function u(t){return typeof t=="string"&&/^(?:\/app\/square\/activities\/number-duel-2026\?room=|\/app\/number-duel\/)[A-Z2-9]{8}$/.test(t)?t:"/app"}export{r as a,u as d,n as v};
