@@ -1,17 +1,25 @@
 {
-  "id": "2026.12.25.6",
-  "publishedAt": "2026-12-25",
+  "id": "2026.12.27.1",
+  "publishedAt": "2026-12-27",
   "locales": {
     "zh-CN": {
-      "title": "德州扑克 · 我的最大牌型",
+      "title": "更稳定的聊天，和好友一起约局",
       "items": [
-        "点击底牌旁的「显示牌型」，随公共牌翻开查看自己的最佳组合。默认关闭，提示仅自己可见。"
+        "普通消息断网可暂存，恢复后按顺序发送。发件箱支持重试和取消。",
+        "跨设备同步已读进度，支持会话分组、置顶、归档和批量管理。",
+        "通讯新增待办，菜单可查看消息与广场收藏，好友名片可写私人备注或进入关系空间。",
+        "游戏俱乐部支持约局、候补、回到牌桌和查看战绩。",
+        "新增每日免打扰、设备备注和本机缓存管理，部分大文件支持断点续传。"
       ]
     },
     "en": {
-      "title": "Texas Hold’em · Your best hand",
+      "title": "More reliable chats and a club for game nights",
       "items": [
-        "Tap Show hand rank beside your cards to highlight your best hand as the board changes. This private hint is off by default."
+        "Regular messages can wait offline. Retry or cancel them in the outbox.",
+        "Read progress syncs across devices. Organize, pin, archive or manage chats in bulk.",
+        "Catch up on requests in Contacts. Save messages and posts, keep private notes or open a shared space with a friend.",
+        "Schedule games, join a waitlist, resume play and check your record in Game club.",
+        "Set quiet hours, name devices and manage local caches. Eligible large uploads can resume."
       ]
     }
   }
