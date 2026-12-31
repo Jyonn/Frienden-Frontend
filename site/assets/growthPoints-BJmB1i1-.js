@@ -1,0 +1,1 @@
+function t(e){return e>0?`+${e}`:String(e)}function o(e,n){const r=/^achievement:founder_medal:(\d{4})$/.exec(e.key);return r?n("profile.founderMedal",{year:Number(r[1])}):e.title}export{o as g,t as s};
